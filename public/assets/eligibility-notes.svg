@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Eligibility notes illustration</title>
+  <desc id="desc">Cards showing SNAP, Medicaid, SSI, public housing and income as common eligibility signals.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6fbff"/><stop offset="1" stop-color="#fff7ed"/></linearGradient></defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="1050" cy="105" r="130" fill="#dbeafe" opacity="0.85"/>
+  <circle cx="135" cy="690" r="170" fill="#dcfce7" opacity="0.7"/>
+  <rect x="70" y="70" width="1060" height="620" rx="36" fill="#fff" stroke="#dae2ef" stroke-width="3"/>
+  <text x="115" y="154" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#143653">Eligibility is a signal, not a promise</text>
+  <text x="118" y="215" font-family="Arial, sans-serif" font-size="28" fill="#475569">Compare programs, income, documents, address and provider availability before applying.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="115" y="340" width="460" height="120" rx="24" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="169" cy="400" r="28" fill="#0f766e"/><text x="225" y="390" font-size="32" font-weight="700" fill="#0f172a">SNAP</text><text x="225" y="430" font-size="20" fill="#475569">Benefit letter or case record</text>
+    <rect x="625" y="340" width="460" height="120" rx="24" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="679" cy="400" r="28" fill="#bf6130"/><text x="735" y="390" font-size="32" font-weight="700" fill="#0f172a">Medicaid</text><text x="735" y="430" font-size="20" fill="#475569">Coverage proof or approval notice</text>
+    <rect x="115" y="510" width="460" height="120" rx="24" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="169" cy="570" r="28" fill="#bf6130"/><text x="225" y="560" font-size="32" font-weight="700" fill="#0f172a">SSI / FPHA</text><text x="225" y="600" font-size="20" fill="#475569">Current award or housing proof</text>
+    <rect x="625" y="510" width="460" height="120" rx="24" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <circle cx="679" cy="570" r="28" fill="#0f766e"/><text x="735" y="560" font-size="32" font-weight="700" fill="#0f172a">Income</text><text x="735" y="600" font-size="20" fill="#475569">Recent pay stubs or tax record</text>
+  </g>
+</svg>

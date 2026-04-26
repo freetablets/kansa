@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Kansas digital access planning illustration</title>
+  <desc id="desc">An original illustration showing a planning board, checklist cards, and a tablet for digital access support.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f4ff"/>
+      <stop offset="1" stop-color="#fff7ed"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <circle cx="1110" cy="150" r="155" fill="#cfe2ff" opacity="0.85"/>
+  <circle cx="220" cy="760" r="190" fill="#dcfce7" opacity="0.65"/>
+  <circle cx="1225" cy="740" r="120" fill="#fed7aa" opacity="0.55"/>
+  <rect x="130" y="180" width="690" height="530" rx="36" fill="#fff" stroke="#cbd5e1" stroke-width="3" filter="url(#shadow)"/>
+  <rect x="175" y="235" width="600" height="75" rx="24" fill="#0f4c81"/>
+  <text x="205" y="283" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#fff">Kansas Digital Access Notes</text>
+  <g font-family="Arial, sans-serif" font-size="26" fill="#1f2937">
+    <rect x="185" y="360" width="575" height="72" rx="18" fill="#f8fafc" stroke="#dbe4f0" stroke-width="2"/>
+    <circle cx="229" cy="396" r="15" fill="#2d7f94"/><text x="265" y="405">Eligibility signals</text>
+    <rect x="185" y="448" width="575" height="72" rx="18" fill="#f8fafc" stroke="#dbe4f0" stroke-width="2"/>
+    <circle cx="229" cy="484" r="15" fill="#c56f30"/><text x="265" y="493">Provider questions</text>
+    <rect x="185" y="536" width="575" height="72" rx="18" fill="#f8fafc" stroke="#dbe4f0" stroke-width="2"/>
+    <circle cx="229" cy="572" r="15" fill="#2d7f94"/><text x="265" y="581">Document checklist</text>
+    <rect x="185" y="624" width="575" height="72" rx="18" fill="#f8fafc" stroke="#dbe4f0" stroke-width="2"/>
+    <circle cx="229" cy="660" r="15" fill="#c56f30"/><text x="265" y="669">Rural coverage notes</text>
+  </g>
+  <rect x="920" y="250" width="290" height="460" rx="36" fill="#1e3049" stroke="#101828" stroke-width="5" filter="url(#shadow)"/>
+  <rect x="945" y="292" width="240" height="368" rx="24" fill="#f8fafc"/>
+  <rect x="970" y="330" width="190" height="52" rx="14" fill="#dbeafe"/>
+  <rect x="970" y="410" width="190" height="52" rx="14" fill="#dcfce7"/>
+  <rect x="970" y="490" width="190" height="52" rx="14" fill="#ffedd5"/>
+  <rect x="987" y="580" width="155" height="40" rx="18" fill="#0f766e"/>
+  <text x="1000" y="606" font-family="Arial, sans-serif" font-size="18" fill="#fff">Check first</text>
+  <rect x="100" y="60" width="620" height="75" rx="28" fill="#fff" stroke="#dbe4f0" stroke-width="2"/>
+  <text x="130" y="108" font-family="Arial, sans-serif" font-size="24" fill="#334155">Low-cost internet, Lifeline and device notes</text>
+</svg>
